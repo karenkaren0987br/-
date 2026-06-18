@@ -1,0 +1,25 @@
+{
+	"folders": [
+		{
+			"path": "../../my game/my-invincible-game/android"
+		},
+		{
+			"path": "../../my game/my-invincible-game/dist"
+		},
+		{
+			"path": "../../my game/my-invincible-game/images"
+		},
+		{
+			"path": "../../my game/my-invincible-game/node_modules"
+		},
+		{
+			"path": "../../my game/my-invincible-game/public"
+		},
+		{
+			"path": "../../my game/my-invincible-game/src"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "android"
+	}
+}
